@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Weather Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body><center>
+    <div class="weather-minimal-layout"> <div class="cloud-wrapper"> <div class="animated-cloud">⛅</div> </div>
+        <header>
+            <h1>Weather</h1><h2> Application</h2>
+            <p>Real-time global weather analytics</p>
+        </header>
+
+        <!-- Search Feature -->
+        <form id="search-form">
+            <input type="text" id="city-input" placeholder="Enter city name (e.g., London, Chennai)..." required autocomplete="off">
+            <button type="submit">Search</button>
+        </form>
+
+        <!-- Error Message Matrix Container -->
+        <div id="error-message" class="error-box hidden"></div>
+
+        <!-- Dynamic Weather Data Display -->
+        <div id="weather-display" class="weather-content hidden">
+            <div class="location-box">
+                <h2 id="city-name">City Name</h2>
+                <p id="weather-desc">Scattered Clouds</p>
+            </div>
+
+            <div class="main-temp">
+                <span id="temp-value">0</span>°C
+            </div>
+
+            <!-- Nested JSON Grid Metrics -->
+            <div class="metrics-grid">
+                <div class="metric-card">
+                    <span class="icon">💧</span>
+                    <div class="metric-info">
+                        <h3>Humidity</h3>
+                        <p id="humidity-value">0%</p>
+                    </div>
+                </div>
+                <div class="metric-card">
+                    <span class="icon">💨</span>
+                    <div class="metric-info">
+                        <h3>Wind Speed</h3>
+                        <p id="wind-value">0 m/s</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html></center>

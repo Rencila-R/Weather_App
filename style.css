@@ -1,0 +1,183 @@
+
+body {
+    background: linear-gradient(135deg, #3ab5c5 40%, #2a5298 60%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.weather-minimal-layout{
+    width: 100%;max-width: 450px;
+    color: white;
+    text-align: center;
+    position: relative;
+}
+
+.animated-cloud {
+    font-size: 3%;
+    filter: drop-shadow(0px 8px 10px rgba(0, 0, 0, 0.3));
+    animation: floatCloud 3s ease-in-out infinite;
+
+@keyframes floatCloud {
+    0% {
+        transform: translateY(0px);
+    }
+    50% {
+        transform: translateY(-12px);
+    }
+        100% {
+            transform: translateY(0px);
+        }
+    
+}
+}
+header h1 {
+    font-size: 7rem;
+    font-weight: 700;
+    margin-bottom: 5px;
+    margin-top:  10px;
+    margin-left: 1px;
+    margin-right: 30px;
+    text-align: left;
+}
+
+header h2 {
+    font-size: 7rem;
+    font-weight: 700;
+    margin-bottom: 5px;
+    margin-top: 5px;
+    margin-left: 1px;
+    margin-right: 300px;
+}
+
+header p {
+    font-size: 0.9rem;
+    opacity: 0.7;
+    margin-bottom: 25px;
+}
+
+form {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+#city-input {
+    flex: 1;
+    padding: 14px 18px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 10px;
+    background: rgba(255, 255, 255, 0.15);
+    color: white;
+    font-size: 16px;
+    outline: none;
+    transition: all 0.3s;
+}
+
+#city-input::placeholder {
+    color: rgba(255, 255, 255, 0.6);
+}
+
+#city-input:focus {
+    background: rgba(255, 255, 255, 0.25);
+    border-color: white;
+}
+
+form button {
+    background: white;
+    color: #1e3c72;
+    border: none;
+    padding: 14px 24px;
+    border-radius: 10px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+form button:hover {
+    background: #f0f0f0;
+    transform: translateY(-2px);
+}
+
+/* Error Message Box Styling */
+.error-box {
+    background: rgba(231, 76, 60, 0.3);
+    border: 1px solid #e74c3c;
+    color: #ff9f93;
+    padding: 12px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+/* Dynamic Content Visibility Control */
+.hidden {
+    display: none !important;
+}
+
+.weather-content {
+    animation: fadeIn 0.5s ease-out forwards;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(15px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.location-box h2 {
+    font-size: 1.8rem;
+    font-weight: 700;
+}
+
+.location-box p {
+    font-size: 1rem;
+    opacity: 0.8;
+    text-transform: capitalize;
+    margin-top: 5px;
+}
+
+.main-temp {
+    font-size: 4.5rem;
+    font-weight: 800;
+    margin: 20px 0;
+    text-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Grid layout for nested data objects */
+.metrics-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.metric-card {
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    padding: 15px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    text-align: left;
+}
+
+.metric-card .icon {
+    font-size: 1.8rem;
+}
+
+.metric-info h3 {
+    font-size: 0.85rem;
+    opacity: 0.7;
+    font-weight: 600;
+}
+
+.metric-info p {
+    font-size: 1.1rem;
+    font-weight: 700;
+    margin-top: 2px;
+}
+
